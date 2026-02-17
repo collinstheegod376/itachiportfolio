@@ -1,0 +1,203 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f0f1a;
+    color: white;
+    }
+
+    .navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    background:linear-gradient(90deg,#2a1f4f,#1c3d5a,#1b6ca8);
+    position:relative;
+    overflow:hidden;
+     }
+
+     .navbar::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    top:-80px;
+    width:350px;
+    height:250px;
+    background:#39b6ff;
+    border-radius:50%;
+    opacity:0.3;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#ff4da6;
+}
+
+.nav-links{
+    display:flex;
+    gap:40px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    position:relative;
+    transition:0.3s ease;
+}
+
+.nav-links a:hover{
+    color:#39b6ff;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:#39b6ff;
+    transition:0.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+
+}
+
+.navbar::after{
+  pointer-events: none;
+}
+
+@media(max-width:768px){
+    .navbar{
+        padding:15px 25px;
+    }
+    .nav-links{
+        gap:20px;
+    }
+}
+
+
+.hero > *{
+    position:relative;
+    z-index:1;
+    }
+
+
+
+    .hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+}
+
+
+.hero > *{
+    position:relative;
+    z-index:1;
+}
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+
+
+
+.navbar::after{
+  pointer-events: none;
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f0f1a;
+    color:white;
+    min-height:100vh;
+    justify-content:center;
+    align-items:center;
+}
+
+
+.contact-wrapper{
+    width:100%;
+    max-width:600px;
+    padding:40px 30px;
+    text-align:center;
+    
+}
+
+
+.contact-wrapper h1{
+    font-size:48px;
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+
+.contact-wrapper p{
+    color:#bcbcbc;
+    margin-bottom:40px;
+    font-size:18px;
+}
+
+
+.contact-box{
+    background:#161625;
+    padding:35px;
+    border-radius:14px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    padding:14px 15px;
+    margin-bottom:18px;
+    border-radius:8px;
+    border:none;
+    background:#1f1f33;
+    color:white;
+    font-size:15px;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus{
+    outline:none;
+    box-shadow:0 0 0 2px #ff4da6;
+}
+.contact-box button{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:50px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    background:linear-gradient(135deg,#242424,#2e2e2e);
+    color:white;
+    transition:0.35s ease;
+}
+
+.contact-box button:hover{
+    background:linear-gradient(135deg,#ff4da6,#c8377c);
+    transform:translateY(-3px);
+}
+
